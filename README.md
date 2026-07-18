@@ -460,6 +460,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CAKM](https://github.com/sanyambassi/thales-cdsp-cakm-mcp-server) - MCP server for Thales CDSP CAKM integration, enabling secure key management, cryptographic operations, and compliance monitoring through AI assistants for Ms SQL and Oracle Databases.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CRDP](https://github.com/sanyambassi/thales-cdsp-crdp-mcp-server) - MCP server for Thales CipherTrust Manager RestFul Data Protection service.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CSM](https://github.com/sanyambassi/thales-cdsp-csm-mcp-server) - MCP server for Thales CipherTrust Secrets Management
+- <img src="https://raw.githubusercontent.com/aristiun/aribot-mcp/main/assets/aribot-icon-400.png" height="14"/> [Aribot](https://github.com/aristiun/aribot-mcp) - Remote MCP server for security work: STRIDE/LINDDUN threat modeling from a design or repo, code, CI/CD and cloud scanning, shadow-AI and API discovery, and compliance checks against NIST, ISO 27001 and SOC 2 - each finding mapped to a control and a remediation. Scoped by OAuth 2.1, RBAC, tenant and licence.
 
 <br />
 
